@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# Large archives (GitHub 100MB limit)
+*.zip
+*.Zip
+*.ZIP
